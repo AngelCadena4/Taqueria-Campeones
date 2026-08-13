@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Repartidores | Taquería Los Campeones</title>
+
+    <link rel="stylesheet" href="css/repartidores.css">
+</head>
+
+<body>
+
+    <!-- Menú lateral -->
+    <aside class="menu">
+
+        <h2>🌮 Taquería</h2>
+
+        <ul>
+            <li><a href="dashboard.html">🏠 Inicio</a></li>
+            <li><a href="pedidos.html">📦 Pedidos</a></li>
+            <li><a href="productos.html">🍴 Productos</a></li>
+            <li><a href="clientes.html">👥 Clientes</a></li>
+            <li><a href="repartidores.html">🛵 Repartidores</a></li>
+            <li><a href="reportes.html">📊 Reportes</a></li>
+            <li><a href="index.html">🚪 Cerrar sesión</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- Contenido principal -->
+    <main class="contenido">
+
+        <header class="encabezado">
+
+            <div>
+                <h1>Gestión de Repartidores</h1>
+                <p>Administra los repartidores y sus entregas</p>
+            </div>
+
+            <button class="btn-nuevo" onclick="mostrarFormulario()">
+                + Nuevo Repartidor
+            </button>
+
+        </header>
+
+
+        <!-- Buscador -->
+        <section class="buscador">
+
+            <input
+                type="text"
+                id="buscarRepartidor"
+                placeholder="Buscar repartidor..."
+                onkeyup="buscarRepartidor()">
+
+        </section>
+
+
+        <!-- Tabla de repartidores -->
+        <section class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Teléfono</th>
+                        <th>Vehículo</th>
+                        <th>Pedidos asignados</th>
+                        <th>Disponibilidad</th>
+                        <th>Acciones</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaRepartidores">
+
+                    <tr>
+                        <td>001</td>
+                        <td>Carlos Hernández</td>
+                        <td>993 456 7890</td>
+                        <td>Motocicleta</td>
+                        <td>2</td>
+
+                        <td>
+                            <span class="disponible">
+                                Disponible
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>002</td>
+                        <td>José Martínez</td>
+                        <td>993 567 8901</td>
+                        <td>Motocicleta</td>
+                        <td>1</td>
+
+                        <td>
+                            <span class="ocupado">
+                                Ocupado
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>003</td>
+                        <td>Luis García</td>
+                        <td>993 678 9012</td>
+                        <td>Bicicleta</td>
+                        <td>0</td>
+
+                        <td>
+                            <span class="disponible">
+                                Disponible
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Formulario -->
+        <section id="formularioRepartidor" class="formulario oculto">
+
+            <h2>Registrar nuevo repartidor</h2>
+
+            <form id="repartidorForm">
+
+                <label for="nombre">
+                    Nombre completo
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Nombre del repartidor"
+                    required>
+
+
+                <label for="telefono">
+                    Teléfono
+                </label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    placeholder="Número de teléfono"
+                    required>
+
+
+                <label for="vehiculo">
+                    Vehículo
+                </label>
+
+                <select id="vehiculo">
+
+                    <option value="Motocicleta">
+                        Motocicleta
+                    </option>
+
+                    <option value="Bicicleta">
+                        Bicicleta
+                    </option>
+
+                    <option value="Automóvil">
+                        Automóvil
+                    </option>
+
+                </select>
+
+
+                <label for="disponibilidad">
+                    Disponibilidad
+                </label>
+
+                <select id="disponibilidad">
+
+                    <option value="Disponible">
+                        Disponible
+                    </option>
+
+                    <option value="Ocupado">
+                        Ocupado
+                    </option>
+
+                </select>
+
+
+                <div class="botones-formulario">
+
+                    <button type="submit" class="btn-guardar">
+                        Guardar repartidor
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn-cancelar"
+                        onclick="ocultarFormulario()">
+
+                        Cancelar
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/repartidores.js"></script>
+
+</body>
+
+</html> 

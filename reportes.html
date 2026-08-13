@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reportes | Taquería Los Campeones</title>
+
+    <link rel="stylesheet" href="css/reportes.css">
+</head>
+
+<body>
+
+    <!-- MENÚ LATERAL -->
+    <aside class="menu">
+
+        <h2>🌮 Taquería</h2>
+
+        <ul>
+            <li><a href="dashboard.html">🏠 Inicio</a></li>
+            <li><a href="pedidos.html">📦 Pedidos</a></li>
+            <li><a href="productos.html">🍴 Productos</a></li>
+            <li><a href="clientes.html">👥 Clientes</a></li>
+            <li><a href="repartidores.html">🛵 Repartidores</a></li>
+            <li><a href="reportes.html">📊 Reportes</a></li>
+            <li><a href="index.html">🚪 Cerrar sesión</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <header class="encabezado">
+
+            <div>
+                <h1>Reportes</h1>
+                <p>Consulta la información general de la taquería</p>
+            </div>
+
+        </header>
+
+
+        <!-- TARJETAS DE RESUMEN -->
+
+        <section class="tarjetas">
+
+            <div class="tarjeta">
+
+                <div class="icono">💰</div>
+
+                <div>
+                    <h3>Ventas del día</h3>
+                    <p>$3,850</p>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <div class="icono">📦</div>
+
+                <div>
+                    <h3>Pedidos</h3>
+                    <p>32</p>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <div class="icono">👥</div>
+
+                <div>
+                    <h3>Clientes</h3>
+                    <p>25</p>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <div class="icono">🍴</div>
+
+                <div>
+                    <h3>Productos vendidos</h3>
+                    <p>87</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FILTROS -->
+
+        <section class="filtros">
+
+            <h2>Consultar ventas</h2>
+
+            <div class="filtros-contenido">
+
+                <div>
+                    <label for="fechaInicio">
+                        Fecha inicial
+                    </label>
+
+                    <input type="date" id="fechaInicio">
+                </div>
+
+
+                <div>
+                    <label for="fechaFin">
+                        Fecha final
+                    </label>
+
+                    <input type="date" id="fechaFin">
+                </div>
+
+
+                <button onclick="generarReporte()">
+                    Generar reporte
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE VENTAS -->
+
+        <section class="tabla-contenedor">
+
+            <h2>Resumen de ventas</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Pedidos</th>
+                        <th>Productos vendidos</th>
+                        <th>Total</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaReportes">
+
+                    <tr>
+                        <td>12/08/2026</td>
+                        <td>32</td>
+                        <td>87</td>
+                        <td>$3,850</td>
+                    </tr>
+
+                    <tr>
+                        <td>11/08/2026</td>
+                        <td>28</td>
+                        <td>72</td>
+                        <td>$3,240</td>
+                    </tr>
+
+                    <tr>
+                        <td>10/08/2026</td>
+                        <td>35</td>
+                        <td>94</td>
+                        <td>$4,120</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- PRODUCTOS MÁS VENDIDOS -->
+
+        <section class="tabla-contenedor">
+
+            <h2>Productos más vendidos</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad vendida</th>
+                        <th>Ingresos</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Tacos al Pastor</td>
+                        <td>120</td>
+                        <td>$1,800</td>
+                    </tr>
+
+                    <tr>
+                        <td>Torta de Pastor</td>
+                        <td>65</td>
+                        <td>$975</td>
+                    </tr>
+
+                    <tr>
+                        <td>Quesadillas</td>
+                        <td>50</td>
+                        <td>$750</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/reportes.js"></script>
+
+</body>
+
+</html> 

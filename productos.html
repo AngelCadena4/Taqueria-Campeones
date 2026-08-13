@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos | Taquería Los Campeones</title>
+
+    <link rel="stylesheet" href="css/productos.css">
+</head>
+
+<body>
+
+    <!-- Menú lateral -->
+    <aside class="menu">
+
+        <h2>🌮 Taquería</h2>
+
+        <ul>
+            <li><a href="dashboard.html">🏠 Inicio</a></li>
+            <li><a href="pedidos.html">📦 Pedidos</a></li>
+            <li><a href="productos.html">🍴 Productos</a></li>
+          <li><a href="clientes.html">👥 Clientes</a></li> 
+          <li><a href="repartidores.html">🛵 Repartidores</a></li>
+           <li><a href="reportes.html">📊 Reportes</a></li>
+            <li><a href="index.html">🚪 Cerrar sesión</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- Contenido principal -->
+    <main class="contenido">
+
+        <header class="encabezado">
+
+            <div>
+                <h1>Gestión de Productos</h1>
+                <p>Administra los productos disponibles en la taquería</p>
+            </div>
+
+            <button class="btn-nuevo" onclick="mostrarFormulario()">
+                + Nuevo Producto
+            </button>
+
+        </header>
+
+
+        <!-- Buscador -->
+        <section class="buscador">
+
+            <input
+                type="text"
+                id="buscarProducto"
+                placeholder="Buscar producto..."
+                onkeyup="buscarProducto()">
+
+        </section>
+
+
+        <!-- Tabla -->
+        <section class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Producto</th>
+                        <th>Descripción</th>
+                        <th>Precio</th>
+                        <th>Inventario</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaProductos">
+
+                    <tr>
+                        <td>001</td>
+                        <td>Tacos al Pastor</td>
+                        <td>Orden de 5 tacos</td>
+                        <td>$75</td>
+                        <td>30</td>
+                        <td>
+                            <span class="disponible">
+                                Disponible
+                            </span>
+                        </td>
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>002</td>
+                        <td>Torta de Pastor</td>
+                        <td>Torta con carne al pastor</td>
+                        <td>$65</td>
+                        <td>20</td>
+                        <td>
+                            <span class="disponible">
+                                Disponible
+                            </span>
+                        </td>
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>003</td>
+                        <td>Quesadilla</td>
+                        <td>Quesadilla de queso</td>
+                        <td>$45</td>
+                        <td>0</td>
+                        <td>
+                            <span class="agotado">
+                                Agotado
+                            </span>
+                        </td>
+                        <td>
+                            <button class="btn-editar">
+                                Editar
+                            </button>
+
+                            <button class="btn-eliminar">
+                                Eliminar
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Formulario -->
+        <section id="formularioProducto" class="formulario oculto">
+
+            <h2>Registrar nuevo producto</h2>
+
+            <form id="productoForm">
+
+                <label for="nombre">
+                    Nombre del producto
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ej. Tacos al Pastor"
+                    required>
+
+
+                <label for="descripcion">
+                    Descripción
+                </label>
+
+                <input
+                    type="text"
+                    id="descripcion"
+                    placeholder="Descripción del producto"
+                    required>
+
+
+                <label for="precio">
+                    Precio
+                </label>
+
+                <input
+                    type="number"
+                    id="precio"
+                    placeholder="0.00"
+                    min="0"
+                    step="0.01"
+                    required>
+
+
+                <label for="inventario">
+                    Inventario
+                </label>
+
+                <input
+                    type="number"
+                    id="inventario"
+                    placeholder="Cantidad disponible"
+                    min="0"
+                    required>
+
+
+                <label for="estado">
+                    Estado
+                </label>
+
+                <select id="estado">
+
+                    <option value="Disponible">
+                        Disponible
+                    </option>
+
+                    <option value="Agotado">
+                        Agotado
+                    </option>
+
+                </select>
+
+
+                <div class="botones-formulario">
+
+                    <button type="submit" class="btn-guardar">
+                        Guardar producto
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn-cancelar"
+                        onclick="ocultarFormulario()">
+
+                        Cancelar
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/productos.js"></script>
+
+</body>
+
+</html>

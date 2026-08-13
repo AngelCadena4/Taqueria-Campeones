@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #f4f4f4;
+}
+
+
+/* MENÚ LATERAL */
+
+.menu {
+    width: 250px;
+    height: 100vh;
+    background: #2E7D32;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.menu h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin: 20px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+.menu a:hover {
+    color: #FFD54F;
+}
+
+
+/* CONTENIDO */
+
+.contenido {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 30px;
+}
+
+
+/* ENCABEZADO */
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.encabezado h1 {
+    color: #2E7D32;
+    margin-bottom: 5px;
+}
+
+.encabezado p {
+    color: #666;
+}
+
+
+/* BOTÓN NUEVO */
+
+.btn-nuevo {
+    background: #FF9800;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-nuevo:hover {
+    background: #F57C00;
+}
+
+
+/* BUSCADOR */
+
+.buscador {
+    margin-bottom: 20px;
+}
+
+.buscador input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+
+/* TABLA */
+
+.tabla-contenedor {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.10);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2E7D32;
+    color: white;
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* ESTADOS */
+
+.estado {
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+}
+
+.preparacion {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.camino {
+    background: #D1ECF1;
+    color: #0C5460;
+}
+
+.entregado {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+
+/* BOTONES */
+
+.btn-editar {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-eliminar {
+    background: #F44336;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* FORMULARIO */
+
+.formulario {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.10);
+}
+
+.formulario h2 {
+    color: #2E7D32;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+
+/* BOTONES DEL FORMULARIO */
+
+.botones-formulario {
+    margin-top: 20px;
+}
+
+.btn-guardar {
+    background: #2E7D32;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    background: #777;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+
+/* OCULTAR FORMULARIO */
+
+.oculto {
+    display: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .menu {
+        width: 200px;
+    }
+
+    .contenido {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+    }
+
+    .encabezado {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
